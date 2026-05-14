@@ -1,0 +1,139 @@
+.exploreContainer {
+  padding: 20px;
+}
+
+/* HEADINGS */
+.exploreHeading {
+  font-size: 28px;
+  margin: 20px 0 10px;
+  font-family: 'Brush Script MT', 'Pacifico', cursive;
+  background: linear-gradient(90deg, #0066ff, #d8ce0e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* TRENDING REELS */
+.reelGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.reelCard {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.reelCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.reelIcon {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 4px 6px;
+  border-radius: 50%;
+  font-size: 12px;
+}
+
+/* SUGGESTED ACCOUNTS */
+.suggestedRow {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.suggestedRow::-webkit-scrollbar {
+  display: none;
+}
+
+.accountCard {
+  min-width: 120px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+
+.accountCard img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.accountCard p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.accountCard button {
+  background: linear-gradient(90deg, #0066ffa4, #d8ce0ea5);
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* POPULAR POSTS */
+.explorePostGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.explorePost {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.explorePost img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.reelIframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+.reelGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.reelCard {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9/16; /* vertical video */
+  border-radius: 12px;
+  overflow: hidden;
+  background: linear-gradient(90deg, #6da7ff, #cdc64f); /* SnapNest theme gradient */
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.reelVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.reelCard:hover .reelVideo {
+  transform: scale(1.05);
+}

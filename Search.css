@@ -1,0 +1,98 @@
+.searchContainer {
+  padding: 20px;
+}
+
+.searchTitle {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    font-size: 28px;
+    margin-bottom: 25px;
+    font-family: 'Brush Script MT', 'Pacifico', cursive;
+    background: linear-gradient(90deg, #0066ff, #d8ce0e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #000000;
+  outline: none;
+}
+
+.searchHint {
+  margin-top: 20px;
+  color: gray;
+}
+
+.searchResults {
+  margin-top: 20px;
+}
+
+.searchItem {
+  padding: 10px;
+  border-bottom: 1px solid #000000;
+  cursor: pointer;
+}
+
+.searchFilters {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);  /* FILL FULL WIDTH */
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.searchFilters::-webkit-scrollbar {
+  display: none;               /* Hide scrollbar */
+}
+
+.filterChip {
+  padding: 10px 0;
+  text-align: center;
+  border-radius: 10px;
+  background: #f2f2f2;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filterChip:hover {
+  background: #e0e0e0;
+}
+
+.filterChip.active {
+  background:linear-gradient(90deg, #0066ff, #d8ce0e);
+  color: #fff;
+}
+
+.searchPostGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-top: 15px;
+}
+
+
+/* Each image box */
+.searchPost {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.searchPost img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.searchPost img:hover {
+  transform: scale(1.05);
+}

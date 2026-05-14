@@ -1,0 +1,196 @@
+.profilePage {
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+}
+
+/* Profile Header */
+.profileHeader {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profilePic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid;
+  border-image: linear-gradient(90deg, #0066ff, #d8ce0e) 1;
+  object-fit: cover;
+}
+/* Profile photo - story style */
+.profileStoryRing {
+  width: 120px;        /* same as your old profile pic size */
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #0066ff, #d8ce0e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profileStoryImg {
+  width: 105px;
+  height: 105px;
+  border-radius: 45%;   /* SAME shape as storyImg */
+  object-fit: cover;
+  background-color: white;
+  padding: 3px;
+}
+
+
+.userInfo h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.handle {
+  color: gray;
+  margin: 2px 0;
+}
+
+.bio {
+  margin: 5px 0 10px 0;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.stats span {
+  font-size: 14px;
+}
+
+.actionButtons button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.followBtn {
+  background: linear-gradient(90deg, #0066ff, #d8ce0e);
+  color: #fff;
+}
+
+.messageBtn {
+  background: #ddd;
+  color: #333;
+}
+
+/* Highlights */
+.highlightsSection {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.highlightCard {
+  text-align: center;
+  flex: 0 0 auto;
+}
+
+.highlightCard img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid;
+  border-image: linear-gradient(90deg, #0066ff, #d8ce0e) 1;
+  object-fit: cover;
+}
+
+.highlightCard p {
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* Media Grid */
+.mediaGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.mediaCard {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.mediaCard img,
+.mediaCard video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.mediaCard img:hover,
+.mediaCard video:hover {
+  transform: scale(1.05);
+}
+
+/* Suggested Users */
+.suggestedSection h3 {
+  margin-bottom: 10px;
+}
+
+.suggestedScroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+}
+
+.suggestedCard {
+  flex: 0 0 auto;
+  text-align: center;
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  min-width: 120px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.suggestedCard img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+.suggestedCard button {
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  border: none;
+  background: linear-gradient(90deg, #0066ff, #d8ce0e);
+  color: #fff;
+  cursor: pointer;
+}
+.storyText {
+  font-size: 12px;
+  margin-top: 5px;
+  text-align: center;
+  max-width: 65px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.mediaCard {
+  position: relative;  /* make sure this exists */
+}
+
+.mediaCard:hover .captionOverlay {
+  opacity: 1 !important;
+}

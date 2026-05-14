@@ -1,0 +1,79 @@
+.logoPart {
+  display: flex;
+  align-items: center;       
+  width: 100px;
+  height: 40px;  
+  padding-top: 50px;
+  padding-left: 20px;
+}
+
+.logoImg{
+    width: 70px;
+    margin-right: 10px;   
+}
+
+.navLinkPart{
+    display: flex;
+    flex-direction:column;
+    margin-top: 50px;
+    margin-left: 10px; 
+    height: 100%;
+}
+
+.navLink{
+    display: flex;
+    border-radius: 5px;
+    height : 35 px;
+    align-items: center;
+    padding-left: 20px;
+    margin-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    cursor: pointer;
+    &:hover{
+        background-color: #ededed;
+    }
+}
+
+.navName{
+    font-weight: 400;
+}
+
+/* Sidebar profile - same as story shape */
+.sideProfileRing {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #0066ff, #d8ce0e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+  flex-shrink: 0;
+
+}
+
+.sideProfileImg {
+  width: 28px;
+  height: 28px;
+  border-radius: 12px;   /* SAME as storyImg */
+  object-fit: cover;
+  background-color: white;
+  padding: 2px;
+}
+
+
+.belowPart{
+    margin-top: auto;
+    padding-bottom: 20px;
+}
+
+.snapNestText{
+    font-size: 34px;
+    font-weight: 800;
+    font-family: 'Brush Script MT', 'Pacifico', cursive;
+    background: linear-gradient(90deg, #0066ff, #d8ce0e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}

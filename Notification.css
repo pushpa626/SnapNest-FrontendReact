@@ -1,0 +1,133 @@
+.notificationMainTitle {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  margin-left: 10px;
+  font-family: 'Brush Script MT', 'Pacifico', cursive;
+
+  background: linear-gradient(90deg, #0066ff, #d8ce0e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.notificationPage {
+  padding: 20px;
+  max-width: 720px;
+}
+
+/* Sections */
+.notificationSection {
+  margin-bottom: 28px;
+}
+
+.gradientBox {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 102, 255, 0.12),
+    rgba(216, 206, 14, 0.12)
+  );
+  padding: 14px;
+  border-radius: 14px;
+}
+
+/* Headers */
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 580;
+  font-size: 20px;
+  margin-bottom: 12px;
+  font-family: 'Brush Script MT', 'Pacifico', cursive;
+}
+
+.sectionTitle {
+  font-weight: 580;
+  font-size: 20px;
+  margin-bottom: 12px;
+  font-family: 'Brush Script MT', 'Pacifico', cursive;
+}
+
+.seeAll {
+  color: #0066ff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Notification Item */
+.notificationItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.spaceBetween {
+  justify-content: space-between;
+}
+
+.leftBlock {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notificationText {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.timeText {
+  font-size: 12px;
+  color: gray;
+  margin-top: 2px;
+}
+
+/* Gradient ring avatar (Instagram style) */
+.avatarRing {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0066ff, #d8ce0e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.avatarRing img {
+  padding: 2px;
+  width: 35px;
+  height: 35px;
+  border-radius: 45%; 
+  display: flex;
+  object-fit: cover;
+  background: white;
+}
+
+/* System notifications */
+.systemItem {
+  align-items: flex-start;
+}
+
+.systemIcon {
+  font-size: 20px;
+  margin-top: 2px;
+}
+
+/* Follow Button (gradient text) */
+.followBtn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 580;
+  padding: 0;
+
+}
+
+.followBtn span {
+  background: linear-gradient(90deg, #0066ff, #d8ce0e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

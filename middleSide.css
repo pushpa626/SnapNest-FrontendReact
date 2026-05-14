@@ -1,0 +1,228 @@
+/* MAIN CONTAINER */
+.middleSide {
+  width: 90%;
+  height: calc(100vh - 10px);
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+/* STORIES */
+.storyContainer {
+  width: 115%;
+  display: flex;
+  gap: 10px;
+  padding: 5px 5px;
+  white-space: nowrap;
+  scrollbar-width: none;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+}
+
+.storyContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.storyCard {
+  width: 65px;
+  flex-shrink: 0;
+
+  display: flex;              /* ✅ FIX (was inline-flex) */
+  flex-direction: column;
+  align-items: center;
+}
+
+.storyRing {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #0066ff, #d8ce0e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.storyImg {
+  padding: 2px;
+  width: 42px;
+  height: 42px;
+  border-radius: 45%;        /* ✅ FIX (was 45%) */
+  object-fit: cover;
+  background-color: white;
+}
+
+/* Scroll Button */
+.storyScrollBtn {
+  position: absolute;
+  right: 5px;
+  top: 40%;
+  transform: translateY(-50%);
+  background: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  z-index: 20;
+}
+
+.storyScrollBtn:hover {
+  background: #f0f0f0;
+}
+
+.storyName {
+  font-size: 12px;
+  margin-top: 5px;
+  text-align: center;   /* ✅ small alignment fix */
+  width: 65px;              
+  white-space: nowrap;      /* single line */
+  overflow: hidden;         /* hide extra text */
+  text-overflow: ellipsis;  /* show ... */
+
+}
+
+/*-------POST------------ */
+.postSection {
+  padding-top: 15px;
+  width: 60%;
+  margin-left: 120px;
+  margin-right: 120px;
+}
+
+.post {
+  width: 115%;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #999999;
+}
+
+.postInfo {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 0;
+}
+
+.postInfoImg {
+  width: 30px;
+  border-radius: 100%;
+  height: 30px;
+}
+
+.postInfousername {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.timingInfo {
+  color: #999999;
+  font-size: 10px;
+}
+
+.postImage {
+  width: 100%;
+}
+
+/* ICONS */
+.iconsBlock {
+  width: 100%;
+  padding: 5px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftIcon {
+  display: flex;
+  gap: 20px;
+}
+
+.likeImg {
+  width: 16px;
+  height: 16px;
+  border-radius: 100%;
+  position: absolute;
+}
+
+.imagesLike {
+  position: relative;
+}
+
+.likeSelection {
+  width: 100%;
+}
+
+.iconsBlock svg {
+  transition: 0.25s ease-in-out;
+  cursor: pointer;
+}
+
+.iconsBlock svg:hover {
+  transform: scale(1.2);
+  fill: url(#blueGoldGradient);
+}
+
+/* Gradient definition for icons */
+svg defs {
+  pointer-events: none;
+}
+
+.likeImg2 {
+  width: 16px;
+  height: 16px;
+  border-radius: 100%;
+  position: absolute;
+  left: 3%;
+}
+
+.noOfLikes {
+  font-size: 12px;
+  font-weight: 600;
+  margin-left: 35px;
+  background: linear-gradient(90deg, #1b02ff, #c4b704);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.postAbout {
+  width: 100%;
+  margin-top: 25px;
+  display: flex;
+}
+
+.postAboutName {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.infoComment {
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.noOfComment {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #999999;
+}
+
+.addComment {
+  color: #999999;
+  margin-top: 2px;
+  font-size: 12px;
+}
+
+.tagIcon {
+  cursor: pointer;
+  opacity: 0.8;
+  transition: 0.2s ease;
+}
+
+.commentSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

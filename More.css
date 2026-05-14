@@ -1,0 +1,52 @@
+.moreContainer {
+  padding: 20px;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+}
+
+.moreTitle {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-family: 'Brush Script MT', 'Pacifico', cursive;
+  background: linear-gradient(90deg, #0066ff, #d8ce0e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  
+}
+
+.moreCard {
+  background-color: #fff;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.moreCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.logoutBtn {
+  background: linear-gradient(90deg, #458cf7, #cac236);
+  color: white;
+  font-weight: bold;
+}
+.logoutBtn:hover{
+  background: linear-gradient(90deg, #02337d, #9a9305);
+}
+/* Add this to App.css */
+.morePageArea {
+  margin-left: 240px;       /* Same as left sidebar width */
+  padding: 20px;
+  width: calc(100% - 240px); /* Fill remaining space */
+  min-height: 100vh;
+  background: #f9f9f9;      /* Optional: background */
+  box-sizing: border-box;
+}
